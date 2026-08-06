@@ -1,9 +1,7 @@
-<h1 align="center">
-Hi 👋, I'm <span style="color:#00BFFF;">Akshay Talabhaktula</span>
-</h1>
+<h1 align="center">Hi 👋, I'm Akshay Talabhaktula</h1>
 
 <h3 align="center">
-Computer Science Engineer | Full Stack Developer | AI Enthusiast | IoT Explorer
+Aspiring Developer | Data Analytics & AI Enthusiast | Full Stack Developer | IoT Explorer
 </h3>
 
 <p align="center">
@@ -14,57 +12,120 @@ Building Innovative and Impactful Solutions Through Code, Creativity, and Contin
 
 # 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering Student
-- 💻 Full Stack Developer
-- 🤖 AI Enthusiast
-- 🌐 Web Developer
-- 📱 IoT Explorer
-- 📊 Power BI Learner
-- 🚀 Currently building real-world projects
-- 📚 Always learning new technologies
+🎓 I am currently pursuing my **B.Tech in Computer Science and Data Science (CSD)**.
+
+I am passionate about **Full Stack Development, Artificial Intelligence, Data Analytics, IoT, and Cybersecurity**. I enjoy solving real-world problems by building practical and innovative software solutions.
+
+I continuously improve my **problem-solving, logical thinking, communication skills, and technical expertise** while exploring modern technologies.
+
+My long-term goal is to build my own **technology startup** that develops impactful software products capable of solving real-world challenges.
 
 ---
 
-# 🚀 Tech Stack
+# 🚀 Current Focus
 
-### Programming Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
-
-### Frontend
-
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-
-### Backend
-
-![NodeJS](https://img.shields.io/badge/NodeJS-green?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
-
-### Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb)
-![Firebase](https://img.shields.io/badge/Firebase-orange?style=for-the-badge&logo=firebase)
+- 🌱 Learning Full Stack Development
+- 🤖 Exploring Artificial Intelligence
+- 📊 Building Data Analytics Projects
+- 🌐 Developing Modern Web Applications
+- 📱 Exploring IoT Solutions
+- 🔐 Learning Cybersecurity Fundamentals
+- 💡 Solving Real-World Problems through Technology
+- 📚 Continuously Learning New Technologies
 
 ---
 
-# 📂 Featured Projects
+# 💻 Tech Stack
 
-- 🌾 Smart Agriculture & Weather Monitoring System
-- 🚦 Smart Transportation System
-- 🏫 ERP Based Student Management System
+## Programming Languages
+
+- C
+- C++
+- Java
+
+## Frontend Development
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+
+## Backend Development
+
+- Node.js
+- Express.js
+
+## Database
+
+- MongoDB
+- Firebase
+
+## Tools & Technologies
+
+- Git
+- GitHub
+- Visual Studio Code
+- Postman
+- Power BI
+- Figma
+- Canva
+- npm
+- Vite
+- REST APIs
+
+---
+
+# 📌 Interests
+
+- Full Stack Development
+- Artificial Intelligence
+- Data Analytics
+- Internet of Things (IoT)
+- Cybersecurity
+- Software Engineering
+- Problem Solving
+- Startup Development
+
+---
+
+# 🚀 Featured Projects
+
+I enjoy working on projects that solve practical and real-world problems.
+
+Some of my featured projects include:
+
 - 🤖 ASTRA-87 AI Assistant
-- 🌱 Thrive360
+- 🌾 Smart Agriculture & Weather Monitoring Platform
+- 🚦 Smart Transportation System
+- 🏫 ERP-Based Student Management System
+- 💙 Thrive360
 - 📊 Netflix Churn Dashboard
+- 🌐 Personal Portfolio Website
+
+---
+
+# 🎯 Career Objective
+
+To become a skilled **Software Engineer and Full Stack Developer**, combining **Artificial Intelligence, Data Analytics, IoT, and Cybersecurity** to create innovative, secure, and impactful software solutions.
+
+My vision is to launch a technology startup that builds products capable of solving meaningful real-world challenges.
 
 ---
 
 # 📫 Connect with Me
 
-- 📧 Email: your-email@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/your-linkedin
-- 🌐 Portfolio: Coming Soon
+📧 **Email**
+
+akshaytalabhaktula7@gmail.com
+
+💼 **LinkedIn**
+
+https://linkedin.com/in/akshay-talabhaktula-503915385
+
+🐙 **GitHub**
+
+https://github.com/akshay300505
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
