@@ -12,13 +12,13 @@ Building Innovative and Impactful Solutions Through Code, Creativity, and Contin
 
 # 👨‍💻 About Me
 
-🎓 I am currently pursuing my **B.Tech in Computer Science and Data Science (CSD)**.
+🎓 B.Tech Computer Science Engineering Student
 
-I am passionate about **Full Stack Development, Artificial Intelligence, Data Analytics, IoT, and Cybersecurity**. I enjoy solving real-world problems by building practical and innovative software solutions.
+💻 Passionate about building innovative software solutions and solving real-world problems through technology.
 
-I continuously improve my **problem-solving, logical thinking, communication skills, and technical expertise** while exploring modern technologies.
+🚀 Continuously exploring modern technologies while improving my development, problem-solving, and communication skills.
 
-My long-term goal is to build my own **technology startup** that develops impactful software products capable of solving real-world challenges.
+🎯 My goal is to become a skilled Software Engineer and build impactful products that make a difference.
 
 ---
 
@@ -30,8 +30,9 @@ My long-term goal is to build my own **technology startup** that develops impact
 - 🌐 Developing Modern Web Applications
 - 📱 Exploring IoT Solutions
 - 🔐 Learning Cybersecurity Fundamentals
-- 💡 Solving Real-World Problems through Technology
+- 💡 Solving Real-World Problems Through Technology
 - 📚 Continuously Learning New Technologies
+- ⚡ Currently exploring Git and GitHub
 
 ---
 
@@ -75,7 +76,7 @@ My long-term goal is to build my own **technology startup** that develops impact
 
 ---
 
-# 📌 Interests
+# 📌 Areas of Interest
 
 - Full Stack Development
 - Artificial Intelligence
@@ -92,7 +93,7 @@ My long-term goal is to build my own **technology startup** that develops impact
 
 I enjoy working on projects that solve practical and real-world problems.
 
-Some of my featured projects include:
+Some of the projects I am building and exploring include:
 
 - 🤖 ASTRA-87 AI Assistant
 - 🌾 Smart Agriculture & Weather Monitoring Platform
@@ -106,9 +107,9 @@ Some of my featured projects include:
 
 # 🎯 Career Objective
 
-To become a skilled **Software Engineer and Full Stack Developer**, combining **Artificial Intelligence, Data Analytics, IoT, and Cybersecurity** to create innovative, secure, and impactful software solutions.
+To become a highly skilled Full Stack Developer and Software Engineer by leveraging Artificial Intelligence, Data Analytics, IoT, and modern web technologies to build innovative and impactful solutions.
 
-My vision is to launch a technology startup that builds products capable of solving meaningful real-world challenges.
+I aspire to launch a technology startup focused on solving meaningful real-world problems through software.
 
 ---
 
@@ -128,4 +129,4 @@ https://github.com/akshay300505
 
 ---
 
-⭐ Thank you for visiting my GitHub profile!
+⭐ Thank you for visiting my GitHub profile. I'm always open to learning, collaborating, and building innovative projects.
