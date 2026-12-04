@@ -23,10 +23,6 @@
   <img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=akshay300505&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
-
 </div>
 
 ---
