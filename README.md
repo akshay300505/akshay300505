@@ -1,25 +1,29 @@
 
 <!-- ====================================================== -->
-<!--             AKSHAY - GITHUB PROFILE README             -->
+<!--          AKSHAY TALABHAKTULA - GITHUB README           -->
 <!-- ====================================================== -->
 
 <div align="center">
 
-# 👋 Hello, I'm Akshay Talabhaktula
+# 👋 Hi, I'm Akshay Talabhaktula
 
-### Computer Science Engineer | Software Developer | AI/ML Explorer
+### Computer Science Engineering Student | Java Developer | Data Analytics Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Real-World+Software+Solutions;Full+Stack+Development;Exploring+AI+%26+Machine+Learning;Data+Science+Enthusiast;Turning+Ideas+Into+Technology" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Practical+Software+Solutions;Exploring+Data+Analytics;Turning+Ideas+Into+Technology" />
 
 <br/>
 
 <a href="https://github.com/akshay300505">
-<img src="https://img.shields.io/badge/GitHub-akshay300505-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GitHub-akshay300505-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/akshay-talabhaktula-503915385">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://wa.me/7671834913" target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/akshay-talabhaktula-503915385">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=akshay300505&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
 
@@ -27,196 +31,140 @@
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science Engineering student passionate about building practical software solutions and exploring emerging technologies.
+I'm a Computer Science and Engineering student pursuing my B.Tech (2024–2028), with an interest in software development, Java programming, web technologies, and data analytics.
 
-I enjoy working across software development, web technologies, data science, and intelligent systems.
+I enjoy learning new technologies, understanding how applications work, and developing practical solutions to real-world problems.
 
-My interests include designing responsive applications, developing scalable backend systems, exploring machine learning, and solving real-world problems through technology.
+My current focus is strengthening my Java programming skills, improving problem-solving abilities, and exploring full-stack application development.
 
-- 🎓 Computer Science Engineering Student
-- 💻 Interested in Full Stack Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 📊 Interested in Data Science and Analytics
-- 🌐 Building responsive and interactive applications
-- ☁️ Exploring Cloud Computing and Modern Software Architecture
+- 🎓 B.Tech in Computer Science and Engineering (2024–2028)
+- ☕ Working with Java and Object-Oriented Programming
+- 📊 Exploring Data Analytics with Power BI
+- 🗄️ Building foundational knowledge in SQL
+- 🧠 Practicing Data Structures and Algorithms
 - 🚀 Focused on continuous learning and practical development
 
-> **Think. Build. Innovate. Improve.**
+> **Think. Learn. Build. Grow.**
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech)**
+
+- Branch: Computer Science and Engineering
+- Institution: Aditya Institute of Technology and Management, Tekkali
+- Academic Duration: 2024 – 2028
 
 ---
 
 ## 💻 Technical Skills
 
-### Programming Languages
+### ☕ Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,python,js&theme=dark"/>
 </p>
 
-### Frontend Development
+### 🌐 Frontend Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
 </p>
 
-### Backend Development
+### 🗄️ Database Technologies
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
 </p>
 
-### Database Technologies
+### 📊 Data Analytics & Data Preparation
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Alteryx-0078C9?style=for-the-badge"/>
 </p>
 
-### Tools and Development Environment
+### 🛠️ Development Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
-</p>
-
-### Data Science and AI
-
-<p align="left">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data_Science-1677B8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-7B61FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Alteryx-0078C9?style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse&theme=dark"/>
 </p>
 
 ---
 
-## 🧠 Areas of Interest
-
-<table>
-<tr>
-<td width="50%">
-
-### 🌐 Software Development
-- Full Stack Development
-- REST API Development
-- Responsive Web Applications
-- Software Engineering
-
-</td>
-<td width="50%">
-
-### 🤖 Intelligent Technologies
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Intelligent Automation
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ☁️ Modern Infrastructure
-- Cloud Computing
-- DevOps Fundamentals
-- Containerization
-- System Design
-
-</td>
-<td width="50%">
-
-### 📊 Data and Analytics
-- Data Analysis
-- Predictive Analytics
-- Data Visualization
-- Database Management
-
-</td>
-</tr>
-</table>
-
----
 
 
 ## 📚 Currently Learning
 
-- Advanced Java and Data Structures
-- Advanced React Development
-- Backend Development and API Integration
-- Machine Learning Fundamentals
-- Generative AI and LLM Applications
-- SQL and Database Management
-- Cloud Computing
-- Docker and DevOps Fundamentals
-- System Design
+- ☕ Advanced Java Programming
+- 🧩 Data Structures and Algorithms using Java
+- 🌐 Frontend Development
+- 🗄️ SQL and Database Management
+- 🔧 Java Backend Development Fundamentals
+- 📊 Data Analytics and Visualization
+- 💡 Problem-Solving and Software Development
+
+---
+
+## 🎯 Learning Goals – [2026-2027]
+
+- [ ] Strengthen Java and Object-Oriented Programming
+- [ ] Improve Data Structures and Algorithms
+- [ ] Develop stronger SQL and database skills
+- [ ] Learn Advanced Java
+- [ ] Start Java Backend Development
+- [ ] Build practical and scalable applications
+- [ ] Improve software engineering fundamentals
+- [ ] Explore Artificial Intelligence and Machine Learning
+- [ ] Contribute to Open Source
+- [ ] Improve technical and problem-solving skills
 
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=akshay300505&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshay300505&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
 <img width="65%" src="https://streak-stats.demolab.com?user=akshay300505&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akshay300505&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
-## 🎯 My 2026 Goals
-
-- [ ] Develop production-ready software projects
-- [ ] Strengthen Data Structures and Algorithms
-- [ ] Build practical AI and ML applications
-- [ ] Improve Full Stack Development skills
-- [ ] Learn modern cloud technologies
-- [ ] Contribute to Open Source
-- [ ] Improve problem-solving skills
-- [ ] Build a strong professional portfolio
-
----
-
 ## 💡 My Development Philosophy
 
-> Great software is not just about writing code. It is about understanding problems, designing solutions, and continuously improving them.
+> Technology keeps evolving, and so should we.
 
-I believe in learning by building, experimenting with new technologies, and developing solutions that create real-world value.
+I believe that becoming a good developer is not just about learning programming languages. It is about understanding problems, thinking logically, writing better code, and continuously improving.
+
+My goal is to transform what I learn into practical skills and meaningful software solutions.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, collaborating on projects, sharing knowledge, and exploring innovative technologies.
+I'm always interested in connecting with fellow developers, learning from experienced professionals, collaborating with others, and exploring new opportunities.
 
 <div align="center">
 
-<a href="https://github.com/akshay300505">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<a href="https://github.com/akshay300505" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/akshay-talabhaktula-503915385">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<a href="https://www.linkedin.com/in/akshay-talabhaktula-503915385" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<br/><br/>
+<a href="https://wa.me/7671834913" target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
 
-### ⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my GitHub profile!
+
+**Learning Today. Building Tomorrow.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0EA5E9&height=120&section=footer"/>
 
